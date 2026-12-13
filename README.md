@@ -4,6 +4,10 @@ An Arduino-based educational prototype integrating gas sensing,
 automated ventilation, visual indicators, audible alerts,
 and Bluetooth communication.
 
+## 🎥 Project Demonstration
+
+[Watch the prototype demonstration](demo.mp4)
+
 ## Overview
 
 This project was developed to explore embedded systems,
